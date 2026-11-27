@@ -2,7 +2,7 @@
 
 Reproducible multi-omics analysis pipeline accompanying the manuscript submitted to ***Cancer Science***:
 
-> **A Primitive Myeloid-Anchored Immunophenotypic State Links Genetic Bifurcation, Bone Marrow Niche Remodeling, Relapse Evolution, and Drug Vulnerability in Pediatric *ETV6-RUNX1* B-ALL**  
+> **Primitive myeloid-anchored state links marrow remodeling, relapse, and drug response in childhood *ETV6-RUNX1* leukemia**  
 > ChengKan Du†, JiaShi Zhu†, SiJian Wang, Yue Zheng, Min Liu & Hong Li*  
 > *Shanghai Children's Hospital, School of Medicine, Shanghai Jiao Tong University, Shanghai, China*
 
