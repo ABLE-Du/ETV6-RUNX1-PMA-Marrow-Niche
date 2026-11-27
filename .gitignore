@@ -1,0 +1,21 @@
+# Institutional clinical workbooks (never commit patient-level data)
+*.xlsx
+*.xls
+
+# Downloaded public data & large intermediate binaries
+data/
+R_libs/
+*.rds
+*.RData
+*.h5
+*.h5ad
+*.tar
+*.tar.gz
+*.gz
+*.zip
+
+# Python / OS artifacts
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
